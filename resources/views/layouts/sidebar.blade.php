@@ -25,9 +25,9 @@
         </li>
 
         <li>
-            <a href="/teachers"
+            <a href="{{ route('attendance') }}"
                class="block px-6 py-3 hover:bg-blue-700 rounded-lg">
-                Teachers
+                Attendance
             </a>
         </li>
         <li>

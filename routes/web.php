@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\StudentController;
+use App\Http\Controllers\AttendanceController;
 
 use Illuminate\Support\Facades\Route;
 
@@ -40,5 +41,11 @@ Route::middleware('auth')->group(function () {
 
 
 Route::resource('students', StudentController::class);
+
+Route::get('/attendance', [AttendanceController::class, 'index'])
+    ->name('attendance');
+Route::post('/attendance/toggle', [AttendanceController::class, 'toggle']);
+Route::post('/attendance/toggle', [AttendanceController::class, 'toggle'])
+    ->name('attendance.toggle');
 
 require __DIR__.'/auth.php';
